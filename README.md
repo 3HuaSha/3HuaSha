@@ -12,7 +12,7 @@ I write software for places that don't usually get good software: a factory floo
 | | |
 |---|---|
 | [**dispatch-system**](https://github.com/3HuaSha/dispatch-system) | Dispatch board, driver PWA with ticket OCR, live Samsara map, OR-Tools load planning. TypeScript, Supabase |
-| **Factory IIoT** (cleaning it up to publish) | ESP32 → MQTT → Postgres → ThingsBoard → Carbon MES → Metabase |
+| [**factory-iiot**](https://github.com/3HuaSha/factory-iiot) | ESP32 boards on ~100 machines → ThingsBoard → Carbon MES work orders, shop-floor PWA, Telegram repair dispatch, morning report |
 | **Stock dashboard** (private) | Python engine for trend stage and support levels, shown in Glance with news from RSSHub, X and YouTube |
 
 ### What I use
