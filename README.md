@@ -17,7 +17,7 @@ I write software for places that don't usually get good software: a factory floo
 
 ### What I use
 
-TypeScript · Node.js · React · Python · C++ · PostgreSQL · Supabase · Docker · AWS · Golang · Rust · R · Java · GCP · MYSQL · Cloudflare Workers 
+TypeScript · Node.js · React · Python · C++ · PostgreSQL · Supabase · Docker · AWS · Golang · Rust · R · Java · GCP · MYSQL · Cloudflare Workers · Reddis · Hive · Hadoop · Kafka
 
 ### Reach me
 
