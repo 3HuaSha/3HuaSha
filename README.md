@@ -2,7 +2,7 @@
 
 I write software for places that don't usually get good software: a factory floor and a truck yard. Most of it starts with something annoying at work, like a machine that stopped and nobody noticed, or a day's dispatch living in a spreadsheet, and ends up as something people open every day.
 
-- Right now I'm wiring up a plastics factory: ESP32 boards on ~100 machines, live counts in ThingsBoard, work orders in Carbon MES, dashboards in Metabase
+- Right now I'm wiring up a plastics factory: ESP32 boards on ~100 machines, live counts in ThingsBoard, work orders in Carbon MES, and next, Metabase and AI analysis on top of Carbon's data
 - I also built the dispatch system a bin rental yard runs on, from the drag-and-drop board to the drivers' phone app
 - On the side I keep a stock dashboard that tells me when to trim
 - I like working across the whole thing, from the firmware on the board to the SQL behind the report
