@@ -17,8 +17,8 @@ I write software for places that don't usually get good software: a factory floo
 
 ### What I use
 
-TypeScript · React · Python · C++ (ESP32) · PostgreSQL · Supabase · Docker · GitLab CI · Railway · Cloudflare Workers
+TypeScript · Node.js · React · Python · C++ · PostgreSQL · Supabase · Docker · AWS · Golang · Rust · R · Java · GCP · MYSQL · Cloudflare Workers 
 
 ### Reach me
 
-<!-- write your contact line here -->
+BowenGao57@gmail.com
